@@ -1,0 +1,5 @@
+Este proyecto, titulado “Desafío Literalura”, es una aplicación de consola desarrollada en Java que simula una Biblioteca Virtual. Su función principal es permitir que los usuarios interactúen con un catálogo de libros y autores, ofreciendo opciones como buscar libros por título, listar autores y obras registradas, filtrar autores vivos en un año específico, consultar libros por idioma, ver los 10 títulos más descargados y acceder a estadísticas generales.
+
+La base de datos inicial se construye a partir de información obtenida de la API pública Gutendex, extrayendo los primeros 320 libros (10 páginas). Estos datos se almacenan de forma local en una base de datos PostgreSQL, sobre la cual trabaja la aplicación para todas sus operaciones posteriores.
+
+El desarrollo de este proyecto formó parte del programa Oracle Next Education (Oracle ONE), teniendo como objetivo demostrar el uso de Spring Boot, la persistencia de datos y el manejo de excepciones, a través de una interfaz sencilla y funcional para el usuario.
